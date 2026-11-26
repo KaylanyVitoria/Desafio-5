@@ -16,8 +16,10 @@ $(document).ready(function () {
 
     $carrossel.owlCarousel({
         items: 1,
-        loop: false,
-        autoplay: false,
+        loop: true,
+        autoplay: true,
+        autoplayTimeout: 5000,
+        autoplayHoverPause: true,
         smartSpeed: 500,
         dots: true,
         dotsData: true,

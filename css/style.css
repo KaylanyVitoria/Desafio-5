@@ -341,3 +341,24 @@ body {
         font-size: clamp(1.5rem, calc(1rem + 3vw), 3rem);
     }
 }
+
+@media (min-width: 901px) {
+    .inicio__conteudo {
+        width: 80%;
+        max-width: none;
+    }
+
+    .inicio__conteudo h1 {
+        max-width: 64.375rem;
+    }
+
+    #inicio .inicio__conteudo .owl-dots {
+        position: absolute;
+        top: 50%;
+        right: 5%;
+        left: auto;
+        flex-direction: column;
+        transform: translateY(-50%);
+        margin-bottom: 0;
+    }
+}
