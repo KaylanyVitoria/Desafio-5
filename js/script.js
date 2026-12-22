@@ -39,11 +39,7 @@ $(document).ready(function () {
     $carrosselDourados.owlCarousel({
         loop: true,
         margin: 20,
-        nav: true,
-        navText: [
-            '<img src="assets/img/seta%20acordeon%20e%20fancybox.svg" alt="">',
-            '<img src="assets/img/seta%20acordeon%20e%20fancybox.svg" alt="">'
-        ],
+        nav: false,
         dots: false,
         smartSpeed: 500,
         responsive: {
